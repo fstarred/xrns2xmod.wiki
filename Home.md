@@ -42,10 +42,10 @@ _the default volume macro will assign the value to the second effect column of t
 
 See below this documentation to read about instruments settings dialog tool
 
-## Global volume effects
-Since Renoise 2.8, Global effect volume is set inside the mastertrack column
+## Global volume effect
+Starting from Renoise 2.8, Global effect volume must be set inside the mastertrack column
 
-Xrns2XMod get the the volume effect command inside the mastertack first column and put the result on the first free column effect found starting from the left. An example below:
+Xrns2XMod get the the volume effect command seeking the mastertack first column and then set the result on the first free column effect found starting from the left. An example below:
 
 _Global Volume_  
 ![mastertrack](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/mastertrack.jpg?raw=true)
