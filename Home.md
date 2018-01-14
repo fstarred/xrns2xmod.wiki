@@ -33,7 +33,7 @@ _right volume value is -12db_
 ![volume_column_converted](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/volume_column_converted.jpg?raw=true)
 
 ## Default Sample Volume
-Renoise can't handle default volume sample, by the way it is possible to set a default volume for the sample in Xrns2XMod and then simulate it by put the default volume inside the second effect column of renoise (which is always ignored by Xrns2Xmod itself)
+Renoise can't handle default volume sample, by the way it is possible to set a default volume for the sample in Xrns2XMod and then simulate it by setting the default volume value on second effect column of renoise (which is always ignored by Xrns2Xmod itself)
 
 Use the helper tool to assign the default volume and assign a key assigned to this macro feature
 
