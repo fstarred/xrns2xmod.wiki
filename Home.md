@@ -171,19 +171,10 @@ Default value for volume is 64, while the converted sample rate is the actual sa
 _Xrns2XMod Shell on Ubuntu platform_
 ![screenshot from 2014-10-28 08-14-11](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/Screenshot%20from%202014-10-28%2008-14-11.png?raw=true)
 
-To run Xrns2XModShell under Linux, you must install [Mono runtime](http://www.mono-project.com/docs/advanced/runtime/). Once mono runtime is correctly installed, download Xrns2XModShell.tar.gz file, copy zipped contents wherever you want and copy the *.so files located under "libs/[x64|x86]" directory (depending to your system's architecture) into Xrns2XModCmd root folder, then run _Xrns2XModShell.exe_ in the same way of Windows binary.
-
-Take a look to README_linux.txt for any further information
-
-Note for Mac users:  
-Xrns2XMod has not been tested on any Mac OS yet, by the way it may be possible to compile and run it.
-For this purpose, try the following:
-
-1) Download Xrns2XMod source code on this site:
-2) Download and install [monodevelop](http://www.mono-project.com/docs/about-mono/supported-platforms/osx/) on your OSX system
-3) Open the solution from the Xrns2XMod source , then Build / Rebuild all
-4) Copy the generated content wherever you like
-5) Open the [BASS site](http://www.un4seen.com/bass.html) and download bass.dylib, libbassflac.dylib, libbassmix.dylib, then copy these files into Xrns2XMod folder
+To run Xrns2XModShell under Linux / OsX, follow these steps:
+1. Download and install mono runtime for your running OS [from this page](http://www.mono-project.com/download/)
+1. Download latest Xrns2XMod release for your running OS [from this page](https://github.com/fstarred/xrns2xmod/releases)
+1. Run `mono Xrns2ModShell.exe [args]`
 
 _MonoDevelop_  
 ![screenshot from 2014-10-28 08-43-11](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/Screenshot%20from%202014-10-28%2008-43-11.png?raw=true)
