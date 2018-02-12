@@ -168,19 +168,29 @@ Assign sample's default volume and sample rate for each sample.
 Default value for volume is 64, while the converted sample rate is the actual sample rate
 
 # Linux/Mac
+
 _Xrns2XMod Shell on Ubuntu platform_
 ![screenshot from 2014-10-28 08-14-11](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/Screenshot%20from%202014-10-28%2008-14-11.png?raw=true)
+
+_Xrns2XMod UI running on Ubuntu OS_  
+![ubuntu](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/ubuntu.jpg?raw=true)
+
+## Run Xrns2XMod
 
 To run Xrns2XModShell under Linux / OsX, follow these steps:
 1. Download and install mono runtime for your running OS [from this page](http://www.mono-project.com/download/)
 1. Download latest Xrns2XMod release for your running OS [from this page](https://github.com/fstarred/xrns2xmod/releases)
 1. Run `mono Xrns2ModShell.exe [args]`
 
-_MonoDevelop_  
-![screenshot from 2014-10-28 08-43-11](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/Screenshot%20from%202014-10-28%2008-43-11.png?raw=true)
+## Compile Xrns2XMod
+1. Download and install mono runtime for your running OS [from this page](http://www.mono-project.com/download/)
+1. Execute the following command for CLI version:
 
-_A screenshot on Linux platform_  
-![ubuntu](https://github.com/fstarred/xrns2xmod/blob/master/docs/images/ubuntu.jpg?raw=true)
+`xbuild <project.csproj> /t:Rebuild /p:Configuration=Release /p:DebugSymbols=false /p:DebugType=portable /p:Platform="x64" /p:OutputPath=<output_path>`
+
+For example, the following will compile and build Xrns2XMod CLI binaries to $HOME/xrns2xmod path:
+
+`xbuild Xrns2XModCmd/Xrns2XModCmd.csproj /t:Rebuild /p:Configuration=Release /p:DebugSymbols=false /p:DebugType=portable /p:Platform="x64" /p:OutputPath=$HOME/xrns2xmod`
 
 # Resources
 
