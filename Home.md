@@ -185,11 +185,10 @@ To run Xrns2XModShell under Linux / OsX, follow these steps:
 ## Compile Xrns2XMod
 1. Download and install mono runtime for your running OS [from this page](http://www.mono-project.com/download/)
 1. Execute the following command for CLI version:
-
 `xbuild <project.csproj> /t:Rebuild /p:Configuration=Release /p:DebugSymbols=false /p:DebugType=portable /p:Platform="x64" /p:OutputPath=<output_path>`
+1. Replace _bass.dll_, _bassmix.dll_, _bassflac.dll_ with proper libraries (download from [un4seen site](http://www.un4seen.com/bass.html#addons) ) or take the libraries from the xrns2xmod binaries
 
 For example, the following will compile and build Xrns2XMod CLI binaries to $HOME/xrns2xmod path:
-
 `xbuild Xrns2XModCmd/Xrns2XModCmd.csproj /t:Rebuild /p:Configuration=Release /p:DebugSymbols=false /p:DebugType=portable /p:Platform="x64" /p:OutputPath=$HOME/xrns2xmod`
 
 # Resources
